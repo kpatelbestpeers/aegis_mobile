@@ -1,0 +1,33 @@
+name: aegis_mobile
+description: "Aegis - Zero-Metadata E2EE Messaging Platform with Spatial WebRTC Video Calling"
+publish_to: "none"
+version: 1.0.0+1
+
+environment:
+  sdk: ">=3.3.0 <4.0.0"
+  flutter: ">=3.19.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+  flutter_riverpod: ^2.5.1
+  flutter_secure_storage: ^9.0.0
+  sqflite_sqlcipher: any
+  path_provider: ^2.1.2
+  path: ^1.9.0
+  crypto: ^3.0.3
+  cryptography: ^2.7.2
+  pointycastle: ^3.7.4
+  uuid: ^4.3.3
+  http: ^1.2.0
+  web_socket_channel: ^2.4.5
+  intl: ^0.19.0
+  collection: ^1.18.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^3.0.0
+
+flutter:
+  uses-material-design: true
